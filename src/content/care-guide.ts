@@ -48,32 +48,86 @@ export const careGuides: Record<CareGuideContent["slug"], CareGuideContent> = {
     careIntro:
       "Light, water and airflow work together to keep a terrarium balanced. Closed and open terrariums manage each of them differently.",
     care: [
-      { title: "Light", points: [
-        { label: "All terrariums", text: "Keep in bright, indirect natural light. Direct sunlight can heat the glass and damage the plants." },
-        { label: "Closed", text: "Place away from windows that receive prolonged direct sunlight." },
-        { label: "Open", text: "Provide bright, indirect light in a space with gentle natural airflow." },
-      ] },
-      { title: "Water", paragraphs: ["Water sparingly. Aim for light, even moisture without leaving the substrate saturated."], points: [
-        { label: "Closed", text: "Mist lightly only when condensation is consistently absent or the substrate begins to look dry. Do not water simply because a number of days has passed." },
-        { label: "Open", text: "Check the moss and growing medium regularly. A light mist every 2–3 days may be needed, depending on room conditions." },
-      ] },
-      { title: "Airflow", points: [
-        { label: "Closed", text: "A light mist on the glass is normal. If heavy condensation remains for more than 24 hours, open the lid for 2–3 hours to release excess moisture." },
-        { label: "Open", text: "No manual ventilation is needed. Normal room airflow is enough." },
-      ] },
+      {
+        title: "Light", points: [
+          { label: "All terrariums", text: "Keep in bright, indirect natural light. Direct sunlight can heat the glass and damage the plants." },
+          { label: "Closed", text: "Place away from windows that receive prolonged direct sunlight." },
+          { label: "Open", text: "Provide bright, indirect light in a space with gentle natural airflow." },
+        ]
+      },
+      {
+        title: "Water", paragraphs: ["Water sparingly. Aim for light, even moisture without leaving the substrate saturated."], points: [
+          { label: "Closed", text: "Mist lightly only when condensation is consistently absent or the substrate begins to look dry. Do not water simply because a number of days has passed." },
+          { label: "Open", text: "Check the moss and growing medium regularly. A light mist every 2–3 days may be needed, depending on room conditions." },
+        ]
+      },
+      {
+        title: "Airflow", points: [
+          { label: "Closed", text: "A light mist on the glass is normal. If heavy condensation remains for more than 24 hours, open the lid for 2–3 hours to release excess moisture." },
+          { label: "Open", text: "No manual ventilation is needed. Normal room airflow is enough." },
+        ]
+      },
+      {
+        title: "Fungal growth",
+        paragraphs: [
+          "Fungal growth can occasionally appear in humid terrariums, particularly when moisture is excessive or organic material begins to decay. Small amounts of fungal activity are not necessarily a sign that the entire ecosystem is unhealthy, but visible growth should be monitored and addressed."
+        ],
+        points: [
+          {
+            label: "Prevention",
+            text: "Avoid overwatering, maintain appropriate moisture levels and remove dead leaves or decaying plant material before they accumulate. Ensure the terrarium receives suitable indirect light."
+          },
+          {
+            label: "Closed",
+            text: "If excess moisture or fungal growth appears, temporarily open the lid to improve ventilation. Allow the environment to stabilise before closing it again."
+          },
+          {
+            label: "Open",
+            text: "Maintain gentle room airflow and avoid keeping the substrate excessively wet. Remove decaying material as soon as it is noticed."
+          },
+          {
+            label: "Treatment",
+            text: "Carefully remove visible fungal growth and any affected dead or decaying plant material using clean tools. Gently clean the affected glass or nearby surfaces with a clean, lightly damp cloth. Avoid disturbing healthy plants and substrate unnecessarily. If the growth persists, temporarily increase ventilation and reassess moisture levels."
+          }
+        ]
+      },
       { title: "Placement", paragraphs: ["Choose a stable indoor position with bright, indirect natural light. Keep the terrarium away from prolonged direct sunlight, heaters and air-conditioner vents, and avoid sudden temperature changes or places where it could be knocked."] },
     ],
     precautions: [
       { title: "Overwatering", text: "Too much water can saturate the substrate, damage roots and cause persistent condensation. Add water in small amounts and check before adding more." },
       { title: "Direct sunlight", text: "Direct sunlight heats the glass and can damage the plants. Choose bright, indirect natural light." },
       { title: "Opening a closed terrarium unnecessarily", text: "Frequent opening disturbs the moisture balance. Open it to release heavy condensation or carry out maintenance." },
+
+      {
+        title: "Ignoring fungal growth",
+        text: "Visible fungal growth should not be left unattended, especially when accompanied by decaying leaves or persistent excess moisture. Remove affected organic material, clean the affected area with a clean tool or cloth and allow additional ventilation when necessary."
+      },
+      {
+        title: "Leaving dead plant material",
+        text: "Dead leaves and decaying plant matter can encourage fungal growth. Inspect the arrangement occasionally and remove damaged or decomposing material carefully using clean tools."
+      },
+
       { title: "Chemical fertilisers", text: "Additional fertiliser is generally unnecessary and can cause excessive growth or upset the balance of the arrangement." },
+
       { title: "Heaters and air conditioners", text: "Strong heat and dry airflow stress the plants and change moisture levels. Choose a stable indoor position away from direct heating or cooling." },
     ],
     faqs: [
       { question: "How often should I water my terrarium?", answer: "There is no single schedule for every terrarium. Closed terrariums need very little additional water. Mist lightly when condensation is consistently absent or the substrate begins to look dry. Open terrariums lose moisture more readily and may need light misting every 2–3 days, depending on their surroundings." },
       { question: "Where should I place my terrarium?", answer: "Choose a stable indoor position with bright, indirect natural light. Keep it away from prolonged direct sunlight, heaters and air-conditioner vents. Avoid places where it could be knocked or exposed to sudden temperature changes." },
       { question: "Why is there condensation inside the glass?", answer: "Condensation is part of the moisture cycle. Water evaporates from the substrate and plants, collects on the cooler glass and returns to the growing medium. A light mist on the glass is normal. If heavy condensation remains for more than 24 hours, open the lid for 2–3 hours." },
+      {
+        question: "Why is fungus growing inside my terrarium?",
+        answer: "Fungal growth can occur naturally in humid environments, particularly when there is excess moisture or decaying organic matter. Remove dead leaves, avoid overwatering and ensure appropriate ventilation. A small amount of fungal activity does not necessarily mean the terrarium is unhealthy, but it should be monitored."
+      },
+      {
+        question: "How do I remove fungus from my terrarium?",
+        answer: "Carefully remove visible fungal growth and any affected dead or decaying plant material using clean tools. Gently clean affected glass or surfaces with a clean, lightly damp cloth. If the terrarium is closed, temporarily open the lid to release excess moisture and improve ventilation. Avoid disturbing healthy plants and substrate unnecessarily. Monitor the area afterwards and reassess watering if the growth returns."
+      },
+      {
+        question: "How can I prevent fungal growth?",
+        answer: "Avoid excessive watering, remove dead leaves regularly and maintain suitable light and moisture conditions. Do not allow decaying organic matter to accumulate. For closed terrariums, open the lid temporarily when excess moisture or persistent heavy condensation develops."
+      },
+      
       { question: "Can I open my terrarium?", answer: "A closed terrarium does not need to be opened routinely. Open it when heavy condensation persists, or when maintenance is needed, such as removing damaged plant material." },
       { question: "How long will my terrarium last?", answer: "A terrarium is a living arrangement, not a permanent or maintenance-free object. How long it lasts depends on suitable light, careful watering and occasional upkeep. With the right conditions, the plants and composition can be enjoyed for a long time, and the arrangement will change as the plants grow." },
       { question: "What should I do if a leaf dies?", answer: "Remove dead or decaying leaves carefully with clean tools so they do not remain in the arrangement. If leaves keep dying, check the light, moisture and airflow conditions." },
